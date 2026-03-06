@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Villa Savoye — Le Corbusier</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">Villa Savoye</a>
+      <div class="nav-links">
+        <a href="#overview">개요</a>
+        <a href="#principles">건축 원리</a>
+        <a href="#spaces">공간</a>
+        <a href="#legacy">유산</a>
+        <a href="#visit">방문</a>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-label="메뉴 열기">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#overview">개요</a>
+    <a href="#principles">건축 원리</a>
+    <a href="#spaces">공간</a>
+    <a href="#legacy">유산</a>
+    <a href="#visit">방문</a>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <img class="hero-bg" src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Villa_Savoye_%288%29.jpg/1280px-Villa_Savoye_%288%29.jpg" alt="Villa Savoye exterior" crossorigin="anonymous">
+    <div class="hero-content">
+      <p class="hero-eyebrow">Le Corbusier, 1928–1931</p>
+      <h1 class="hero-title">Villa Savoye</h1>
+      <p class="hero-subtitle">근대 건축의 다섯 가지 원칙이<br>하나의 건축물로 완성되다.</p>
+      <a href="#overview" class="hero-cta">자세히 알아보기 <span class="arrow">&#8595;</span></a>
+    </div>
+  </section>
+
+  <!-- Overview Section -->
+  <section class="section section-overview" id="overview">
+    <div class="container">
+      <div class="section-label">개요</div>
+      <h2 class="section-title fade-in">기계 시대의 주거,<br>건축의 혁명.</h2>
+      <p class="section-desc fade-in">
+        빌라 사보아는 프랑스 파리 근교 푸아시(Poissy)에 위치한
+        근대 건축의 걸작입니다. 르 코르뷔지에(Le Corbusier)와
+        그의 사촌 피에르 잔느레(Pierre Jeanneret)가
+        사보아 가족의 주말 별장으로 설계한 이 건물은,
+        건축 역사의 흐름을 완전히 바꿔놓았습니다.
+      </p>
+    </div>
+
+    <div class="stats-grid fade-in">
+      <div class="stat-card">
+        <span class="stat-number">1931</span>
+        <span class="stat-label">완공 연도</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-number">408m&sup2;</span>
+        <span class="stat-label">건축 면적</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-number">5</span>
+        <span class="stat-label">건축 원리</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-number">1965</span>
+        <span class="stat-label">역사 기념물 지정</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Image Break -->
+  <section class="image-break">
+    <div class="image-break-inner" id="parallax1">
+      <img class="image-break-bg" src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/VillaSavoworke.jpg/1280px-VillaSavoworke.jpg" alt="Villa Savoye detail" crossorigin="anonymous">
+      <div class="image-break-overlay"></div>
+      <div class="image-break-text fade-in">
+        <p>"주택은 살기 위한 기계이다."</p>
+        <span>— 르 코르뷔지에</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Principles Section -->
+  <section class="section section-principles" id="principles">
+    <div class="container">
+      <div class="section-label">근대 건축의 5원칙</div>
+      <h2 class="section-title fade-in">다섯 가지 원칙.<br>하나의 완성.</h2>
+      <p class="section-desc fade-in">
+        르 코르뷔지에는 근대 건축이 나아가야 할 방향을
+        다섯 가지 원칙으로 정리했습니다.
+        빌라 사보아는 이 원칙들이 가장 완벽하게 구현된 건축물입니다.
+      </p>
+    </div>
+
+    <div class="principles-list">
+      <div class="principle-card fade-in">
+        <div class="principle-icon">
+          <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="10" y="50" width="6" height="20" rx="3" fill="currentColor"/>
+            <rect x="25" y="50" width="6" height="20" rx="3" fill="currentColor"/>
+            <rect x="49" y="50" width="6" height="20" rx="3" fill="currentColor"/>
+            <rect x="64" y="50" width="6" height="20" rx="3" fill="currentColor"/>
+            <rect x="5" y="40" width="70" height="8" rx="2" fill="currentColor" opacity="0.3"/>
+            <rect x="8" y="15" width="64" height="23" rx="3" fill="currentColor" opacity="0.15"/>
+          </svg>
+        </div>
+        <div class="principle-number">01</div>
+        <h3 class="principle-title">필로티 (Pilotis)</h3>
+        <p class="principle-desc">
+          건물을 기둥 위에 올려 지면을 해방합니다.
+          자동차가 건물 아래를 통과하고,
+          정원이 건물 밑으로 이어집니다.
+        </p>
+      </div>
+
+      <div class="principle-card fade-in">
+        <div class="principle-icon">
+          <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="10" y="55" width="60" height="3" rx="1.5" fill="currentColor" opacity="0.2"/>
+            <rect x="10" y="20" width="60" height="30" rx="3" fill="currentColor" opacity="0.15"/>
+            <rect x="15" y="25" width="22" height="20" rx="2" fill="currentColor" opacity="0.3"/>
+            <rect x="42" y="25" width="22" height="20" rx="2" fill="currentColor" opacity="0.3"/>
+          </svg>
+        </div>
+        <div class="principle-number">02</div>
+        <h3 class="principle-title">자유로운 평면 (Free Plan)</h3>
+        <p class="principle-desc">
+          구조벽 대신 기둥이 하중을 지탱하므로,
+          내부 공간을 자유롭게 구성할 수 있습니다.
+        </p>
+      </div>
+
+      <div class="principle-card fade-in">
+        <div class="principle-icon">
+          <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="10" y="15" width="60" height="50" rx="3" fill="currentColor" opacity="0.1"/>
+            <rect x="10" y="15" width="3" height="50" fill="currentColor" opacity="0.3"/>
+            <rect x="67" y="15" width="3" height="50" fill="currentColor" opacity="0.3"/>
+            <rect x="10" y="15" width="60" height="3" fill="currentColor" opacity="0.3"/>
+            <rect x="10" y="62" width="60" height="3" fill="currentColor" opacity="0.3"/>
+            <rect x="15" y="25" width="50" height="25" rx="2" fill="currentColor" opacity="0.25"/>
+          </svg>
+        </div>
+        <div class="principle-number">03</div>
+        <h3 class="principle-title">자유로운 입면 (Free Facade)</h3>
+        <p class="principle-desc">
+          외벽이 구조적 역할에서 벗어나
+          창문의 크기와 위치를 자유롭게 배치할 수 있습니다.
+        </p>
+      </div>
+
+      <div class="principle-card fade-in">
+        <div class="principle-icon">
+          <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="10" y="20" width="60" height="40" rx="3" fill="currentColor" opacity="0.1"/>
+            <rect x="15" y="25" width="50" height="10" rx="1" fill="currentColor" opacity="0.4"/>
+            <line x1="15" y1="40" x2="65" y2="40" stroke="currentColor" stroke-width="2" opacity="0.2"/>
+            <line x1="15" y1="48" x2="65" y2="48" stroke="currentColor" stroke-width="2" opacity="0.2"/>
+            <line x1="15" y1="56" x2="40" y2="56" stroke="currentColor" stroke-width="2" opacity="0.2"/>
+          </svg>
+        </div>
+        <div class="principle-number">04</div>
+        <h3 class="principle-title">수평 연속창 (Ribbon Window)</h3>
+        <p class="principle-desc">
+          건물 전체를 가로지르는 긴 띠 형태의 창문이
+          내부에 균일한 빛을 제공하고 탁 트인 전망을 선사합니다.
+        </p>
+      </div>
+
+      <div class="principle-card fade-in">
+        <div class="principle-icon">
+          <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="10" y="35" width="60" height="30" rx="3" fill="currentColor" opacity="0.1"/>
+            <rect x="15" y="15" width="50" height="25" rx="3" fill="currentColor" opacity="0.2"/>
+            <circle cx="30" cy="27" r="5" fill="currentColor" opacity="0.3"/>
+            <rect x="40" y="22" width="20" height="2" rx="1" fill="currentColor" opacity="0.3"/>
+            <rect x="40" y="28" width="15" height="2" rx="1" fill="currentColor" opacity="0.3"/>
+          </svg>
+        </div>
+        <div class="principle-number">05</div>
+        <h3 class="principle-title">옥상 정원 (Roof Garden)</h3>
+        <p class="principle-desc">
+          평평한 지붕 위에 정원을 조성하여,
+          건물이 차지한 녹지를 지붕 위에서 되돌려줍니다.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Spaces Section -->
+  <section class="section section-spaces" id="spaces">
+    <div class="container">
+      <div class="section-label">공간 탐험</div>
+      <h2 class="section-title fade-in">세 개의 층.<br>하나의 산책로.</h2>
+      <p class="section-desc fade-in">
+        빌라 사보아는 '건축적 산책(Promenade Architecturale)'이라는
+        개념을 통해, 방문자가 건물 내부를 거닐며
+        공간의 변화를 체험하도록 설계되었습니다.
+      </p>
+    </div>
+
+    <div class="spaces-timeline">
+      <div class="space-item fade-in">
+        <div class="space-floor">1F</div>
+        <div class="space-content">
+          <h3>지상층 — 필로티와 진입</h3>
+          <p>
+            필로티 위에 떠 있는 건물의 지상층은 자동차의 회전 반경에 맞춰
+            곡면 유리벽으로 설계되었습니다. 차고, 하인 방, 세탁실이
+            이 층에 배치되어 있으며, 경사로가 2층으로의 여정을 시작합니다.
+          </p>
+        </div>
+      </div>
+
+      <div class="space-item fade-in">
+        <div class="space-floor">2F</div>
+        <div class="space-content">
+          <h3>주거층 — 빛과 공간의 조화</h3>
+          <p>
+            가족의 주요 생활 공간이 펼쳐지는 2층입니다. 거실,
+            침실, 주방, 그리고 넓은 테라스가 수평 연속창을 통해
+            자연과 연결됩니다. 내부의 경사로는 옥상 정원까지
+            연속적인 공간 체험을 제공합니다.
+          </p>
+        </div>
+      </div>
+
+      <div class="space-item fade-in">
+        <div class="space-floor">RF</div>
+        <div class="space-content">
+          <h3>옥상 — 하늘의 정원</h3>
+          <p>
+            솔라리움과 옥상 정원이 있는 최상층입니다.
+            곡면 벽이 바람을 막아주며, 열린 하늘 아래에서
+            주변 자연 풍경을 감상할 수 있는 공간입니다.
+            건축적 산책의 정점이 이곳에서 완성됩니다.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Second Image Break -->
+  <section class="image-break image-break-2">
+    <div class="image-break-inner" id="parallax2">
+      <img class="image-break-bg" src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Villa_Savoye_%2810%29.jpg/1280px-Villa_Savoye_%2810%29.jpg" alt="Villa Savoye interior" crossorigin="anonymous">
+      <div class="image-break-overlay"></div>
+      <div class="image-break-text fade-in">
+        <p>"건축은 빛 아래에서 모인 매스들의<br>능숙하고 정확하며 장엄한 유희이다."</p>
+        <span>— 르 코르뷔지에</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Legacy Section -->
+  <section class="section section-legacy" id="legacy">
+    <div class="container">
+      <div class="section-label">유산</div>
+      <h2 class="section-title fade-in">시대를 초월한<br>건축적 유산.</h2>
+      <p class="section-desc fade-in">
+        빌라 사보아는 완공 이후 90여 년이 지난 지금까지도
+        전 세계 건축가와 디자이너에게 영감을 주고 있습니다.
+      </p>
+    </div>
+
+    <div class="timeline fade-in">
+      <div class="timeline-item">
+        <div class="timeline-year">1928</div>
+        <div class="timeline-content">
+          <h4>설계 시작</h4>
+          <p>사보아 가족의 의뢰로 르 코르뷔지에가 설계를 시작합니다.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-year">1931</div>
+        <div class="timeline-content">
+          <h4>완공</h4>
+          <p>3년간의 공사 끝에 빌라 사보아가 완성됩니다.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-year">1940</div>
+        <div class="timeline-content">
+          <h4>전쟁의 상흔</h4>
+          <p>제2차 세계대전 중 독일군과 연합군에 의해 점령되며 심각하게 훼손됩니다.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-year">1965</div>
+        <div class="timeline-content">
+          <h4>역사 기념물 지정</h4>
+          <p>프랑스 정부가 역사 기념물로 지정하여 보존을 시작합니다.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-year">2016</div>
+        <div class="timeline-content">
+          <h4>유네스코 세계유산</h4>
+          <p>르 코르뷔지에의 다른 작품들과 함께 유네스코 세계문화유산에 등재됩니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Visit Section -->
+  <section class="section section-visit" id="visit">
+    <div class="container">
+      <div class="section-label">방문 안내</div>
+      <h2 class="section-title fade-in">직접 경험하세요.</h2>
+      <p class="section-desc fade-in">
+        건축적 산책을 직접 체험하고,
+        르 코르뷔지에가 꿈꾼 미래의 주거를 만나보세요.
+      </p>
+    </div>
+
+    <div class="visit-cards fade-in">
+      <div class="visit-card">
+        <div class="visit-card-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+            <circle cx="12" cy="10" r="3"/>
+          </svg>
+        </div>
+        <h4>위치</h4>
+        <p>82 Rue de Villiers<br>78300 Poissy, France</p>
+      </div>
+      <div class="visit-card">
+        <div class="visit-card-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"/>
+            <polyline points="12 6 12 12 16 14"/>
+          </svg>
+        </div>
+        <h4>운영 시간</h4>
+        <p>화–일: 10:00 – 17:00<br>월요일 휴관</p>
+      </div>
+      <div class="visit-card">
+        <div class="visit-card-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="1" y="4" width="22" height="16" rx="2" ry="2"/>
+            <line x1="1" y1="10" x2="23" y2="10"/>
+          </svg>
+        </div>
+        <h4>입장료</h4>
+        <p>성인: 8&euro;<br>18세 미만: 무료</p>
+      </div>
+      <div class="visit-card">
+        <div class="visit-card-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="7" width="20" height="14" rx="2" ry="2"/>
+            <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+          </svg>
+        </div>
+        <h4>교통</h4>
+        <p>파리 생라자르역에서<br>RER A선 Poissy역 하차</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <span class="footer-logo">Villa Savoye</span>
+        <p class="footer-tagline">근대 건축의 영원한 걸작</p>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Villa Savoye Tribute Page. Educational purposes only.</p>
+        <p>Le Corbusier &amp; Pierre Jeanneret, 1928–1931</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
